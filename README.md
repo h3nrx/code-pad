@@ -1,32 +1,17 @@
 # Code Pad
 
-A small Windows editor with a folder sidebar, tabs and syntax highlighting.
+A portable Windows editor for working in a folder. Tabs, syntax highlighting and quick file search.
 
-[Download Code-Pad.exe](https://github.com/h3nrx/code-pad/releases/latest/download/Code-Pad.exe) · [Deutsch](README.de.md)
+[![Latest release](https://img.shields.io/github/v/release/h3nrx/code-pad?style=flat-square&labelColor=42464d&color=161b22&label=release)](https://github.com/h3nrx/code-pad/releases/latest) [![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-161b22?style=flat-square&labelColor=42464d)](LICENSE) [![Windows 10 and 11](https://img.shields.io/badge/Windows-10_%2F_11-161b22?style=flat-square&labelColor=42464d)](#install) [![Rust and egui](https://img.shields.io/badge/Rust-egui-161b22?style=flat-square&labelColor=42464d&logo=rust&logoColor=white)](https://github.com/emilk/egui) &nbsp; **English** · [Deutsch](README.de.md)
 
-![Code Pad showing a folder, three open tabs and a TypeScript file in the light theme](.github/assets/light.jpg)
+**[Download Code-Pad.exe](https://github.com/h3nrx/code-pad/releases/latest/download/Code-Pad.exe)**
 
-## Getting started
+![Code Pad with a file tree, tabs and a TypeScript file in the light theme](.github/assets/light.jpg)
 
-Run the portable `Code-Pad.exe` on Windows 10 or 11 (64-bit) and press `Ctrl+O` to open a folder. The executable is unsigned, so Windows SmartScreen may show a prompt. Code Pad opens UTF-8 text files.
+## Install
 
-- `Ctrl+P` opens a file by name.
-- `Ctrl+F` finds text. `Ctrl+H` replaces it.
-- `Ctrl+Shift+P` opens the command palette.
+Open `Code-Pad.exe` on 64-bit Windows 10 or 11, then press `Ctrl+O` to open a folder. Code Pad opens UTF-8 text files.
 
-Code Pad restores your tabs, cursor and scroll position when you come back. You can turn off the cursor and typing animations in Settings.
+`Ctrl+P` jumps to a file, `Ctrl+F` searches the open file, and `Ctrl+Shift+P` opens the command palette.
 
-<details>
-<summary>Build from source</summary>
-
-Install [Rust](https://rustup.rs) with the MSVC toolchain and Visual Studio Build Tools with the C++ workload.
-
-```powershell
-cargo run --release
-```
-
-Run `cargo test` to run the tests. To package the portable executable, run `.\release.ps1 -Version 1.0.0 -BuildOnly`.
-
-</details>
-
-[Release notes](https://github.com/h3nrx/code-pad/releases/latest) · [Changelog](CHANGELOG.md) · [GPL-3.0](LICENSE)
+[Guide](docs/guide.md) · [All shortcuts](docs/guide.md#shortcuts) · [Build from source](docs/guide.md#build-from-source) · [Changelog](CHANGELOG.md)
